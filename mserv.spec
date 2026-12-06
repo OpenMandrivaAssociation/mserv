@@ -41,7 +41,7 @@ client.
 
 Due to the standarised TCP protocol there are many 3rd-party clients available,
 including desktop (both UNIX and Windows) graphical clients. There's even an
-emacs plug-in (written by Lars Bjønnes) in lisp, and an infra-red controller
+emacs plug-in (written by Lars BjÃ¸nnes) in lisp, and an infra-red controller
 interface (written by David Brownlee)!
 
 %package -n %{libname}
