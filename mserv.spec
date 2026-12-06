@@ -67,7 +67,7 @@ applications which will use %{name}.
 
 %prep
 %setup -q
-%patch0 -p0
+%patch 0 -p0
 
 %build
 autoreconf -fi
